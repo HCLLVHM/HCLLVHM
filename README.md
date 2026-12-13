@@ -39,7 +39,6 @@
 
 | 项目 | 说明 | 状态 |
 | --- | --- | :---: |
-| **[UnityScriptTrainer](https://github.com/HCLLVHM/UnityScriptTrainer)** | 一些 Unity 游戏的内置修改器（C#） | 🌐 公开 |
 | **LabLink** | 局域网文件传输与协作：hub / client 双角色、配对审批、Web 管理台、多语言界面 | 💻 本地 |
 | **LabCenter** | 实验室管理平台：Web 后台 + 大屏看板，覆盖申请、接单、检测、报告全流程 | 💻 本地 |
 | **实验室报告生成器** | 把检测数据一键生成 Word 报告，内置模板与批量导出 | 💻 本地 |
