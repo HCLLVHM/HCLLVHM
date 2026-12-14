@@ -4,7 +4,7 @@
 
 <div align="center">
 
-# Hi there 👋 我是 HCLLVHM
+# Hi there 👋 我是 HCLStudio
 
 **Python 工具开发者 · 实验室自动化 · 桌面应用与局域网服务**
 
@@ -40,6 +40,7 @@
 
 | 项目 | 说明 | 状态 |
 | --- | --- | :---: |
+| **[lanshare](https://github.com/HCLLVHM/lanshare)** | 局域网文件共享：网页端 + WebDAV + 分片续传 + 分享链接 + 回收站，单进程 Tkinter，中/英/越三语 | 🌐 公开 |
 | **LabLink** | 局域网文件传输与协作：hub / client 双角色、配对审批、Web 管理台、多语言界面 | 💻 本地 |
 | **LabCenter** | 实验室管理平台：Web 后台 + 大屏看板，覆盖申请、接单、检测、报告全流程 | 💻 本地 |
 | **实验室报告生成器** | 把检测数据一键生成 Word 报告，内置模板与批量导出 | 💻 本地 |
@@ -66,7 +67,7 @@
 
 ## 📫 联系我
 
-- GitHub：[@HCLLVHM](https://github.com/HCLLVHM)
+- GitHub：[@HCLLVHM](https://github.com/HCLLVHM)（显示名 HCLStudio）
 - Email：125500205@qq.com
 
 ---
