@@ -10,6 +10,7 @@
 
 [![Website](https://img.shields.io/badge/Website-labdrop.top-38bdf8?style=flat-square&logo=googlechrome&logoColor=white)](https://www.labdrop.top/)
 [![LanShare](https://img.shields.io/badge/Release-LanShare%204.33.0-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM/lanshare/releases/tag/v4.33.0)
+[![Teardown](https://img.shields.io/badge/Release-%E6%8B%86%E6%9C%BA%E6%8A%A5%E5%91%8A%E7%94%9F%E6%88%90%E5%99%A8%201.3.0-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM/teardown-report-generator/releases/tag/v1.3.0)
 [![GitHub](https://img.shields.io/badge/GitHub-HCLLVHM-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM)
 [![Email](https://img.shields.io/badge/Email-125500205%40qq.com-005FF9?style=flat-square&logo=maildotru&logoColor=white)](mailto:125500205@qq.com)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
@@ -55,6 +56,28 @@
 </p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.labdrop.top/teardown-report-generator/"><img src="docs/projects/teardown-report-generator.png" alt="拆机报告生成器主界面" width="100%" /></a>
+<br />
+<b>拆机报告生成器 · 照片一键生成拆机报告</b>
+<p>把照片文件夹和 Excel 记录自动整理成专业 PPTX 拆机报告：按 SN 分组排版、模板套用、离线运行，支持 CLI 与中 / 英 / 越三语界面。</p>
+<p>
+<a href="https://github.com/HCLLVHM/teardown-report-generator">仓库</a> ·
+<a href="https://github.com/HCLLVHM/teardown-report-generator/releases/tag/v1.3.0">v1.3.0</a> ·
+<a href="https://www.labdrop.top/teardown-report-generator/">项目主页</a>
+</p>
+</td>
+<td width="50%" valign="top">
+<br />
+<b>更多项目与使用说明</b>
+<p>个人站汇总了全部开源项目的截图、功能说明、下载入口与使用手册；这里展示的工具也在持续更新。</p>
+<p>
+<a href="https://www.labdrop.top/">个人站</a> ·
+<a href="https://github.com/HCLLVHM">GitHub</a>
+</p>
+</td>
+</tr>
 </table>
 
 ### 其他在做的项目
@@ -89,8 +112,9 @@
 
 ## 🌱 最近动态
 
+- **2026-12** · [拆机报告生成器 v1.3.0](https://github.com/HCLLVHM/teardown-report-generator/releases/tag/v1.3.0) 开源发布：照片文件夹 + Excel 记录一键生成 PPTX 拆机报告，附带单文件 exe 与 [项目主页](https://www.labdrop.top/teardown-report-generator/)
 - **2026-12** · [LanShare 4.33.0](https://github.com/HCLLVHM/lanshare/releases/tag/v4.33.0) 发布：Windows 单文件 exe 上线，网页端、WebDAV、分片续传与回收站装进一个程序
-- **2026-12** · 个人站绑定自有域名 **[www.labdrop.top](https://www.labdrop.top/)**，并上线 LanShare 与图片批处理器两个项目详情页
+- **2026-12** · 个人站绑定自有域名 **[www.labdrop.top](https://www.labdrop.top/)**，并上线 LanShare、图片批处理器与拆机报告生成器项目详情页
 - **进行中** · LabCenter 与 LabLink 持续迭代：只读大屏、TOTP 二次验证、多账户与文件锁
 - **进行中** · 图片批处理器：补充文档、模型训练指南与单元测试，V15 界面持续打磨
 
