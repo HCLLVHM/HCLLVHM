@@ -11,8 +11,8 @@
 [![Website](https://img.shields.io/badge/Website-labdrop.top-38bdf8?style=flat-square&logo=googlechrome&logoColor=white)](https://www.labdrop.top/)
 [![LanShare](https://img.shields.io/badge/Release-LanShare%204.33.1-2ea44f?style=flat-square&logo=github&logoColor=white)](https://assets.labdrop.top/apps/lanshare/releases/4.33.1/LanShare-4.33.1.exe)
 [![Teardown](https://img.shields.io/badge/Release-%E6%8B%86%E6%9C%BA%E6%8A%A5%E5%91%8A%E7%94%9F%E6%88%90%E5%99%A8%201.4.0-2ea44f?style=flat-square&logo=github&logoColor=white)](https://assets.labdrop.top/apps/teardown-report-generator/releases/1.4.0/teardown-report-generator-v1.4.0.zip)
-[![Image Batch Processor](https://img.shields.io/badge/Release-Image%20Batch%20Processor%2015.28-2ea44f?style=flat-square&logo=github&logoColor=white)](https://assets.labdrop.top/apps/image-batch-processor/releases/15.28/ImgProc_V15.28_Multi_Lite.exe)
-[![Image Batch AI](https://img.shields.io/badge/Release-Image%20Batch%20AI%2015.28-2ea44f?style=flat-square&logo=github&logoColor=white)](https://assets.labdrop.top/apps/image-batch-processor-ai/releases/15.28/ImgProc_V15.28_Multi_AI.zip)
+[![Image Batch Processor](https://img.shields.io/badge/Release-Image%20Batch%20Processor%2015.28-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_Lite.exe)
+[![Image Batch AI](https://img.shields.io/badge/Release-Image%20Batch%20AI%2015.28-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_AI.zip)
 [![LabLink](https://img.shields.io/badge/Release-LabLink%202.0.0-2ea44f?style=flat-square&logo=github&logoColor=white)](https://assets.labdrop.top/apps/lablink/releases/2.0.0/LabLink-2.0.0-portable-20261219.zip)
 [![GitHub](https://img.shields.io/badge/GitHub-HCLLVHM-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
@@ -25,7 +25,7 @@
 
 公开项目围绕四类本地工具展开：**批量图像处理**、**局域网文件分享与传输**、**文档自动化**。设计上优先离线可用与低依赖：核心服务使用 Python 标准库 HTTP + SQLite WAL，界面使用 Tkinter 或原生 HTML / JavaScript，按场景选择 PyInstaller 或 Nuitka 打包。
 
-每个项目都附带可核对的信息：功能边界、发布清单、SHA-256 校验、更新记录，以及可以直接讨论实现细节的入口。项目详情与文档汇总在 **[www.labdrop.top](https://www.labdrop.top/)**，版本清单与下载统一走 **[assets.labdrop.top](https://assets.labdrop.top/)**。
+每个项目都附带可核对的信息：功能边界、发布清单、SHA-256 校验、更新记录，以及可以直接讨论实现细节的入口。项目详情与文档汇总在 **[www.labdrop.top](https://www.labdrop.top/)**，版本清单与下载见各项目 **GitHub Releases** 与 **[assets.labdrop.top](https://assets.labdrop.top/)**。
 
 ## 公开项目
 
@@ -50,7 +50,7 @@
 <p>批量改尺寸、五种裁切策略、增强、水印与格式转换；本地算法开箱即用，可选 YOLO + Segment Anything 智能裁切。单文件 Python + Tkinter，中 / 英 / 越三语，475 项单元测试。</p>
 <p>
 <a href="https://github.com/HCLLVHM/image-batch-processor">仓库</a> ·
-<a href="https://assets.labdrop.top/apps/image-batch-processor/releases/15.28/ImgProc_V15.28_Multi_Lite.exe">V15.28</a> · <a href="https://assets.labdrop.top/apps/image-batch-processor-ai/releases/15.28/ImgProc_V15.28_Multi_AI.zip">V15.28 AI 版</a> ·
+<a href="https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_Lite.exe">V15.28</a> · <a href="https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_AI.zip">V15.28 AI 版</a> ·
 <a href="https://github.com/HCLLVHM/image-batch-processor/blob/main/docs/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md">使用说明</a> ·
 <a href="https://github.com/HCLLVHM/image-batch-processor/discussions">讨论</a>
 </p>
@@ -85,12 +85,12 @@
 
 | 项目 | 最新版本 | 获取 |
 | --- | --- | --- |
-| 图片批处理器 | V15.28 | [Windows Lite](https://assets.labdrop.top/apps/image-batch-processor/releases/15.28/ImgProc_V15.28_Multi_Lite.exe) · [AI 版](https://assets.labdrop.top/apps/image-batch-processor-ai/releases/15.28/ImgProc_V15.28_Multi_AI.zip) · [latest.json](https://assets.labdrop.top/apps/image-batch-processor/latest.json) |
+| 图片批处理器 | V15.28 | [Windows Lite](https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_Lite.exe) · [AI 版](https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_AI.zip) · [GitHub Release](https://github.com/HCLLVHM/image-batch-processor/releases/tag/v15.28) |
 | LabLink | 2.0.0 | [便携包](https://assets.labdrop.top/apps/lablink/releases/2.0.0/LabLink-2.0.0-portable-20261219.zip) · [latest.json](https://assets.labdrop.top/apps/lablink/latest.json) |
 | LanShare | 4.33.1 | [下载](https://assets.labdrop.top/apps/lanshare/releases/4.33.1/LanShare-4.33.1.exe) · [latest.json](https://assets.labdrop.top/apps/lanshare/latest.json) |
 | 拆机报告生成器 | 1.4.0 | [下载](https://assets.labdrop.top/apps/teardown-report-generator/releases/1.4.0/teardown-report-generator-v1.4.0.zip) · [latest.json](https://assets.labdrop.top/apps/teardown-report-generator/latest.json) |
 
-> 发布文件均附 SHA-256 校验；公开版本只通过上方仓库与 assets.labdrop.top 分发。
+> 发布文件均附 SHA-256 校验；公开版本通过各项目 GitHub Releases 与 assets.labdrop.top 分发。
 
 ## 技术栈
 
@@ -128,7 +128,7 @@
 
 - **2026-12-19** · 多款程序更新：LanShare 4.33.1、拆机报告生成器 1.4.0、图片批处理器 V15.28 AI 版与 LabLink 2.0.0 便携包更新已发布到 [assets.labdrop.top](https://assets.labdrop.top/)
 - **2026-12** · [LabLink 2.0.0](https://assets.labdrop.top/apps/lablink/latest.json)：WebView 界面迁移，hub / client 双角色、配对审批、Web 管理台与多语言界面，提供 Windows 便携包
-- **2026-12** · [图片批处理器 V15.28](https://assets.labdrop.top/apps/image-batch-processor/releases/15.28/ImgProc_V15.28_Multi_Lite.exe)：最新构建上线，支持从 [assets.labdrop.top](https://assets.labdrop.top/) 直接获取与校验
+- **2026-12** · [图片批处理器 V15.28](https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_Lite.exe)：最新构建上线，Lite 与 AI 完整版均可从 [GitHub Releases](https://github.com/HCLLVHM/image-batch-processor/releases/tag/v15.28) 获取与校验
 - **2026-12** · [拆机报告生成器 v1.4.0](https://assets.labdrop.top/apps/teardown-report-generator/releases/1.4.0/teardown-report-generator-v1.4.0.zip)：照片文件夹 + Excel 批量生成 PPTX，附单文件 exe 与 [项目主页](https://www.labdrop.top/teardown-report-generator/)
 - **2026-12** · [LanShare 4.33.1](https://assets.labdrop.top/apps/lanshare/releases/4.33.1/LanShare-4.33.1.exe)：Windows 单文件 exe 发布，网页端、WebDAV、分片续传与回收站集成在单进程中
 - **2026** · 项目文档站上线：[www.labdrop.top](https://www.labdrop.top/) 提供中英文项目页、使用说明与发布记录；下载与版本清单迁至 R2 发布通道
