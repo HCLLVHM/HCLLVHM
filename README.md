@@ -13,7 +13,7 @@
 [![Teardown](https://img.shields.io/badge/Release-%E6%8B%86%E6%9C%BA%E6%8A%A5%E5%91%8A%E7%94%9F%E6%88%90%E5%99%A8%201.4.0-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM/teardown-report-generator/releases/download/v1.4.0/teardown-report-generator-v1.4.0.zip)
 [![Image Batch Processor](https://img.shields.io/badge/Release-Image%20Batch%20Processor%2015.28-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_Lite.exe)
 [![Image Batch AI](https://img.shields.io/badge/Release-Image%20Batch%20AI%2015.28-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_AI.zip)
-[![LabLink](https://img.shields.io/badge/Release-LabLink%202.0.0-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM/HCLLVHM/releases/download/lablink-v2.0.0/LabLink-2.0.0-portable-20261219.zip)
+[![LabLink](https://img.shields.io/badge/Release-LabLink%202.0.0-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM/labLink/releases/download/v2.0.0/LabLink-2.0.0-portable-20261219.zip)
 [![GitHub](https://img.shields.io/badge/GitHub-HCLLVHM-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HCLLVHM)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
@@ -73,8 +73,9 @@
 <b>LabLink · 局域网文件传输与协作</b>
 <p>2.0.0 完成 WebView 界面迁移：hub / client 双角色、配对审批、Web 管理台与多语言界面；提供 Windows 便携包，支持直连局域网传输。</p>
 <p>
-<a href="https://github.com/HCLLVHM/HCLLVHM/releases/download/lablink-v2.0.0/LabLink-2.0.0-portable-20261219.zip">2.0.0 便携包</a> ·
-<a href="https://github.com/HCLLVHM/HCLLVHM/releases/tag/lablink-v2.0.0">GitHub Release</a>
+<a href="https://github.com/HCLLVHM/labLink/releases/download/v2.0.0/LabLink-2.0.0-portable-20261219.zip">2.0.0 便携包</a> ·
+<a href="https://github.com/HCLLVHM/labLink/releases/tag/v2.0.0">GitHub Release</a> ·
+<a href="https://github.com/HCLLVHM/labLink">仓库</a>
 </p>
 </td>
 </tr>
@@ -85,7 +86,7 @@
 | 项目 | 最新版本 | 获取 |
 | --- | --- | --- |
 | 图片批处理器 | V15.28 | [Windows Lite](https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_Lite.exe) · [AI 版](https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_AI.zip) · [GitHub Release](https://github.com/HCLLVHM/image-batch-processor/releases/tag/v15.28) |
-| LabLink | 2.0.0 | [便携包](https://github.com/HCLLVHM/HCLLVHM/releases/download/lablink-v2.0.0/LabLink-2.0.0-portable-20261219.zip) · [GitHub Release](https://github.com/HCLLVHM/HCLLVHM/releases/tag/lablink-v2.0.0) |
+| LabLink | 2.0.0 | [便携包](https://github.com/HCLLVHM/labLink/releases/download/v2.0.0/LabLink-2.0.0-portable-20261219.zip) · [GitHub Release](https://github.com/HCLLVHM/labLink/releases/tag/v2.0.0) |
 | LanShare | 4.33.1 | [下载](https://github.com/HCLLVHM/lanshare/releases/download/v4.33.1/LanShare-4.33.1.exe) · [GitHub Release](https://github.com/HCLLVHM/lanshare/releases/tag/v4.33.1) |
 | 拆机报告生成器 | 1.4.0 | [下载](https://github.com/HCLLVHM/teardown-report-generator/releases/download/v1.4.0/teardown-report-generator-v1.4.0.zip) · [GitHub Release](https://github.com/HCLLVHM/teardown-report-generator/releases/tag/v1.4.0) |
 
@@ -126,7 +127,7 @@
 ## 最近更新
 
 - **2026-12-19** · 多款程序更新：LanShare 4.33.1、拆机报告生成器 1.4.0、图片批处理器 V15.28 AI 版与 LabLink 2.0.0 便携包已发布到 GitHub Releases（历史版本保留在 [assets.labdrop.top](https://assets.labdrop.top/)）
-- **2026-12** · [LabLink 2.0.0](https://github.com/HCLLVHM/HCLLVHM/releases/tag/lablink-v2.0.0)：WebView 界面迁移，hub / client 双角色、配对审批、Web 管理台与多语言界面，提供 Windows 便携包
+- **2026-12** · [LabLink 2.0.0](https://github.com/HCLLVHM/labLink/releases/tag/v2.0.0)：WebView 界面迁移，hub / client 双角色、配对审批、Web 管理台与多语言界面，提供 Windows 便携包
 - **2026-12** · [图片批处理器 V15.28](https://github.com/HCLLVHM/image-batch-processor/releases/download/v15.28/ImgProc_V15.28_Multi_Lite.exe)：最新构建上线，Lite 与 AI 完整版均可从 [GitHub Releases](https://github.com/HCLLVHM/image-batch-processor/releases/tag/v15.28) 获取与校验
 - **2026-12** · [拆机报告生成器 v1.4.0](https://github.com/HCLLVHM/teardown-report-generator/releases/download/v1.4.0/teardown-report-generator-v1.4.0.zip)：照片文件夹 + Excel 批量生成 PPTX，附单文件 exe 与 [项目主页](https://www.labdrop.top/teardown-report-generator/)
 - **2026-12** · [LanShare 4.33.1](https://github.com/HCLLVHM/lanshare/releases/download/v4.33.1/LanShare-4.33.1.exe)：Windows 单文件 exe 发布，网页端、WebDAV、分片续传与回收站集成在单进程中
